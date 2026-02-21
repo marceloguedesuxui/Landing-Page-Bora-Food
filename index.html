@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="img/bfood.png" type="image/x-icon" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>BoraFood-Delivery</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+  </head>
+  <body>
+    <!-- ==================== HEADER ==================== -->
+    <header>
+      <nav id="navbar">
+        <i class="fa-solid fa-burger" id="nav_logo">
+          <span id="nav-logo-text">BoraFood</span>
+        </i>
+
+        <ul id="nav_list">
+          <li class="nav-item active">
+            <a href="#home">Início</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu">Cardápio</a>
+          </li>
+          <li class="nav-item">
+            <a href="#testimonials">Avaliações</a>
+          </li>
+        </ul>
+
+        <div class="header-buttons">
+          <a href="#app_download" class="btn-nav">
+            Baixar agora
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+        </div>
+
+        <div id="cart_clear_message" style="display: none;position: absolute;top: 10px;right: 20px;background-color: #4caf50;color: white;padding: 8px 12px;border-radius: 5px;font-size: 14px;z-index: 100;"></div>
+        <button id="mobile_btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main id="content">
+      <!-- ==================== HERO SECTION ==================== -->
+      <section id="home">
+        <div class="shape"></div>
+        <div id="cta">
+          <h1 class="title">
+            O sabor que vai até
+            <span>você.</span>
+          </h1>
+
+          <p class="description">
+            Peça agora a melhor pizza, hambúrguer ou açaí da região. Qualidade,
+            preço justo e entrega super-rápida. Clicou, chegou!
+          </p>
+
+          <div id="cta_buttons">
+            <a href="#menu">
+            </a>
+            <a href="#testimonials">
+            </a>
+          </div>
+
+          <div class="social-media-buttons">
+            <a href="">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </div>
+        </div>
+
+        <div id="banner">
+          <img src="img/hamburguer.png" alt="" />
+        </div>
+        <!-- Infinite Scrolling Bar -->
+        <div class="infinite-bar">
+          <div class="track">
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+          </div>
+          <div class="track">
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+            <i class="fa-solid fa-burger"></i>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURES SECTION ==================== -->
+      <section id="features">
+        <h2 class="section-title-2">Por que escolher o BoraFood?</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-motorcycle"></i>
+            </div>
+            <h3>Entrega Rápida</h3>
+            <p>
+              Sua comida chega quentinha em minutos. Nossa frota é a mais ágil
+              da região.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <h3>Sabor Inigualável</h3>
+            <p>
+              Ingredientes frescos e selecionados para proporcionar a melhor
+              experiência gastronômica.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3>Suporte Premium</h3>
+            <p>
+              Atendimento exclusivo e rápido para resolver qualquer dúvida ou
+              pedido.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== MENU SECTION ==================== -->
+      <section id="menu">
+        <div class="menu-header">
+          <h3 class="section-subtitle">Os mais pedidos</h3>
+        </div>
+
+        <div class="container swiper">
+          <div class="wrapper">
+            <div class="card-list swiper-wrapper">
+              <!-- Dish Card 1 -->
+              <div class="card swiper-slide">
+                <div class="card-image">
+                  <img src="img/costela-1.png" alt="costela-1" />
+                  <p class="card-tag">Costela Suina</p>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">A melhor Costela Suina com batata</h3>
+                  <p class="card-texto">
+                    Costelinha barbecue é um prato amplamente adorado em
+                    diversas culturas e idades, transmitindo uma sensação de
+                    comida caseira e saborosa.
+                  </p>
+                  <div class="card-footer">
+                    <div class="card-profile">
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                    </div>
+                    <div class="dish-price">
+                      <h4>R$65,00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Dish Card 2 -->
+              <div class="card swiper-slide">
+                <div class="card-image">
+                  <img src="img/Pizza-1.png" alt="Pizza-1" />
+                  <p class="card-tag">Pizza calabresa</p>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">
+                    Sabor que conquista, pizza de calabresa!
+                  </h3>
+                  <p class="card-texto">
+                    Nossa pizza de calabresa é a perfeita união de massa fresca
+                    e crocante, molho de tomate artesanal, queijo derretido no
+                    ponto e rodelas generosas de calabresa.
+                  </p>
+                  <div class="card-footer">
+                    <div class="card-profile">
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                    </div>
+                    <div class="dish-price">
+                      <h4>R$70,00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Dish Card 3 -->
+              <div class="card swiper-slide">
+                <div class="card-image">
+                  <img src="img/Burger-1.png" alt="Burger" />
+                  <p class="card-tag">Hamburger</p>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">O hambúrguer dos seus sonhos!</h3>
+                  <p class="card-texto">
+                    Suculento e irresistível. O hambúrguer é a combinação
+                    perfeita de carne grelhada no ponto, queijo derretido,
+                    vegetais frescos e um molho secreto que vai te conquistar.
+                  </p>
+                  <div class="card-footer">
+                    <div class="card-profile">
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                    </div>
+                    <div class="dish-price">
+                      <h4>R$45,00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Dish Card 4 -->
+              <div class="card swiper-slide">
+                <div class="card-image">
+                  <img src="img/Patel-1.png" alt="Pastel" />
+                  <p class="card-tag">Pastel de carne</p>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">Pastel Crocante e Saboroso.</h3>
+                  <p class="card-texto">
+                    Crocante por fora, recheado por dentro. O pastel perfeito te
+                    espera. Experimente o nosso pastel irresistível!
+                  </p>
+                  <div class="card-footer">
+                    <div class="card-profile">
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                    </div>
+                    <div class="dish-price">
+                      <h4>R$25,00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Dish Card 5 -->
+              <div class="card swiper-slide">
+                <div class="card-image">
+                  <img src="img/Acai-1.png" alt="Acai-1" />
+                  <p class="card-tag">Açaí cremoso e irresistível</p>
+                </div>
+                <div class="card-content">
+                  <h3 class="card-title">Mergulhe na energia do Açaí!</h3>
+                  <p class="card-texto">
+                    Delicie-se com a combinação perfeita de frutas frescas,
+                    granola crocante e o toque doce que só o nosso açaí tem.
+                  </p>
+                  <div class="card-footer">
+                    <div class="card-profile">
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                      <i class="fa-solid fa-star" style="color: #f1c112"></i>
+                    </div>
+                    <div class="dish-price">
+                      <h4>R$36,00</h4>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TESTIMONIALS SECTION ==================== -->
+      <section id="testimonials">
+        <img src="img/motoboy2.png" id="testimonial_chef" alt="" />
+
+        <div id="testimonials_content">
+          <h2 class="section-title">Avaliações</h2>
+          <h3 class="section-subtitle">O que os clientes dizem sobre nós.</h3>
+
+          <div id="feedbacks">
+            <!-- Feedback 1 -->
+            <div class="feedback">
+              <img src="img/avatar-1.png" class="feedback-avatar" alt="" />
+
+              <div class="feedback-content">
+                <div class="feedback-header">
+                  <p class="feedback-name">Carlos Fonseca</p>
+                  <div class="feedback-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="feedback-comment">
+                  "Eu amo a seção de Avaliações! Sempre peço o 'Mega Cheddar'. O
+                  que mais me impressiona é a agilidade do BoraFood. O
+                  entregador é sempre muito simpático e a entrega é de fato
+                  'Rápida'."
+                </p>
+              </div>
+            </div>
+
+            <!-- Feedback 2 -->
+            <div class="feedback">
+              <img src="img/avatar-2.png" class="feedback-avatar" alt="" />
+
+              <div class="feedback-content">
+                <div class="feedback-header">
+                  <p class="feedback-name">Amanda Ribeiro</p>
+                  <div class="feedback-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
+                </div>
+                <p class="feedback-comment">
+                  "A qualidade dos hambúrgueres do BoraFood é incomparável! O
+                  lanche chegou super rápido, quentinho e montado perfeitamente.
+                  Dá para sentir que os ingredientes são frescos."
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      <!-- ==================== APP DOWNLOAD SECTION ==================== -->
+      <section id="app_download">
+            <div class="app-content">
+                <h2 class="section-title text-slider">
+                    <span>Baixe agora e leve o BoraFood com você.</span>
+                    <span>Tudo do BoraFood direto no seu celular.</span>
+                    <span>Tudo que você ama comer. Baixe já!</span>
+                </h2>
+                <h3 class="section-subtitle">Baixe nosso App!</h3>
+                <p>Tenha descontos exclusivos, acompanhe seu pedido em tempo real e muito mais.</p>
+                <div class="app-buttons">
+                    <a href="#" target="_blank">
+                        <img src="img/google play.png" alt="Google Play">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="img/App store.png" alt="App Store">
+                    </a>
+                </div>
+            </div>
+            <div class="app-image">
+                <img src="img/App-Borafood.png" alt="">
+            </div>
+        </section>
+
+      <!-- ==================== NEWSLETTER SECTION ==================== -->
+      <section id="newsletter">
+        <div class="newsletter-content">
+          <h2 class="section-subtitle" style="text-align: center">
+            Não perca nenhuma oferta!
+          </h2>
+          <p>Inscreva-se para receber cupons exclusivos e novidades.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Seu melhor e-mail" />
+
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+      <div id="footer_items">
+        <span id="copyright"> &copy UX/UI Designer Marcelo Guedes 2025 </span>
+
+        <div class="social-media-buttons">
+          <a href="">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <a href="">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
